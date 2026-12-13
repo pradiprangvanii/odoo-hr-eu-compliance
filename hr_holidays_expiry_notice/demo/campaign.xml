@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!-- Copyright 2026 Pradip Rangvani. License LGPL-3.0 or later (https://www.gnu.org/licenses/lgpl-3.0.html). -->
+<odoo noupdate="1">
+    <record id="demo_employee" model="hr.employee">
+        <field name="name">Robin Example</field>
+    </record>
+</odoo>

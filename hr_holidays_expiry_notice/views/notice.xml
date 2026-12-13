@@ -1,0 +1,137 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!-- Copyright 2026 Pradip Rangvani. License LGPL-3.0 or later (https://www.gnu.org/licenses/lgpl-3.0.html). -->
+<odoo>
+    <record id="campaign_list" model="ir.ui.view">
+        <field name="name">leave.expiry.campaign.list</field>
+        <field name="model">leave.expiry.campaign</field>
+        <field name="arch" type="xml">
+            <list>
+                <field name="name"/><field name="company_id"/><field name="year" options="{'enable_formatting': False}"/>
+                <field name="send_on"/><field name="cutoff"/><field name="owner_id"/>
+                <field name="state" widget="badge" decoration-success="state == 'active'"/>
+                <field name="activity_ids" widget="list_activity"/>
+            </list>
+        </field>
+    </record>
+    <record id="campaign_form" model="ir.ui.view">
+        <field name="name">leave.expiry.campaign.form</field>
+        <field name="model">leave.expiry.campaign</field>
+        <field name="arch" type="xml">
+            <form>
+                <header>
+                    <button name="action_preview" type="object" string="Refresh coverage" invisible="state == 'closed'"/>
+                    <button name="action_activate" type="object" string="Activate" class="btn-primary"
+                        groups="hr_holidays.group_hr_holidays_manager" invisible="state not in ('draft','paused')"
+                        confirm="Start automatic notices on the selected date?"/>
+                    <button name="action_reconcile" type="object" string="Check email results"
+                        groups="hr_holidays.group_hr_holidays_manager" invisible="state not in ('active','paused')"/>
+                    <button name="action_pause" type="object" string="Pause" invisible="state != 'active'"
+                        groups="hr_holidays.group_hr_holidays_manager"/>
+                    <button name="action_finish_campaign" type="object" string="Close" invisible="state not in ('active','paused')"
+                        groups="hr_holidays.group_hr_holidays_manager" confirm="Close this campaign and start retention?"/>
+                    <field name="state" widget="statusbar"/>
+                </header>
+                <sheet>
+                    <h1><field name="name" readonly="state != 'draft'" placeholder="Annual leave"/></h1>
+                    <group>
+                        <group>
+                            <field name="company_id" readonly="state != 'draft'"/><field name="owner_id" readonly="state != 'draft'"/><field name="year" options="{'enable_formatting': False}" readonly="state != 'draft'"/>
+                            <field name="type_ids" readonly="state != 'draft'" widget="many2many_tags" options="{'no_create':True}"/>
+                        </group>
+                        <group>
+                            <field name="send_on" readonly="state != 'draft'"/><field name="cutoff" readonly="state != 'draft'"/><field name="interval" readonly="state != 'draft'"/>
+                            <field name="lead" readonly="state != 'draft'"/><field name="retention" readonly="state != 'draft'"/>
+                        </group>
+                    </group>
+                    <field name="hold" groups="hr_holidays.group_hr_holidays_manager"/>
+                    <notebook>
+                        <page string="Coverage" name="coverage">
+                            <field name="coverage_ids">
+                                <list decoration-warning="status == 'review'" decoration-success="status == 'covered'">
+                                    <field name="employee_id"/><field name="label"/><field name="remaining"/>
+                                    <field name="risk" invisible="status == 'review'"/><field name="unit"/>
+                                    <field name="checked_on"/><field name="status" widget="badge"/>
+                                </list>
+                            </field>
+                        </page>
+                        <page string="Notices" name="notices"><field name="notice_ids"/></page>
+                        <page string="Wording" name="wording">
+                            <group>
+                                <group string="English"><field name="text_en" readonly="state != 'draft'"/><field name="receipt_en" readonly="state != 'draft'"/></group>
+                                <group string="German"><field name="text_de" readonly="state != 'draft'"/><field name="receipt_de" readonly="state != 'draft'"/></group>
+                            </group>
+                        </page>
+                    </notebook>
+                </sheet>
+            </form>
+        </field>
+    </record>
+    <record id="notice_list" model="ir.ui.view">
+        <field name="name">leave.expiry.notice.list</field>
+        <field name="model">leave.expiry.notice</field>
+        <field name="arch" type="xml">
+            <list create="0" edit="0" delete="0">
+                <field name="name"/><field name="as_of"/><field name="cutoff"/><field name="wave"/>
+                <field name="channel"/><field name="status" widget="badge"/><field name="confirmed_at"/>
+            </list>
+        </field>
+    </record>
+    <record id="notice_form" model="ir.ui.view">
+        <field name="name">leave.expiry.notice.form</field>
+        <field name="model">leave.expiry.notice</field>
+        <field name="arch" type="xml">
+            <form create="0" edit="0" delete="0">
+                <header>
+                    <button name="action_confirm" type="object" string="Confirm receipt"
+                        class="btn-primary" invisible="not can_confirm"/>
+                    <button name="action_handover" type="object" string="Record handover"
+                        groups="hr_holidays.group_hr_holidays_user" invisible="status != 'paper'"/>
+                    <button name="action_replace" type="object" string="Issue updated paper copy"
+                        confirm="Check previous delivery first. Replace this notice with current figures?"
+                        groups="hr_holidays.group_hr_holidays_user"
+                        invisible="status not in ('paper','failed','unknown','bounced')"/>
+                    <button name="action_bounce" type="object" string="Record bounce"
+                        confirm="Have you verified that this email bounced?"
+                        groups="hr_holidays.group_hr_holidays_manager" invisible="status != 'sent'"/>
+                    <field name="status" widget="statusbar"/>
+                </header>
+                <sheet>
+                    <h1><field name="name"/></h1>
+                    <group>
+                        <field name="body" nolabel="1" colspan="2"/>
+                        <field name="filename" invisible="1"/><field name="pdf" filename="filename"/>
+                        <field name="purpose"/><field name="parent_id" groups="hr_holidays.group_hr_holidays_user"/>
+                        <field name="digest"/><field name="sent_on"/><field name="confirmed_at"/>
+                    </group>
+                    <field name="event_ids" groups="hr_holidays.group_hr_holidays_user">
+                        <list><field name="kind"/><field name="actor_id"/><field name="occurred_on"/>
+                            <field name="method"/><field name="occurred_at"/><field name="create_date" optional="hide"/></list>
+                    </field>
+                </sheet>
+            </form>
+        </field>
+    </record>
+    <record id="handover_form" model="ir.ui.view">
+        <field name="name">leave.expiry.handover.form</field>
+        <field name="model">leave.expiry.handover</field>
+        <field name="arch" type="xml">
+            <form>
+                <group><field name="notice_id" readonly="1" force_save="1"/><field name="day"/><field name="method"/></group>
+                <footer><button name="action_record" type="object" string="Record handover" class="btn-primary"/>
+                    <button string="Cancel" special="cancel"/></footer>
+            </form>
+        </field>
+    </record>
+    <record id="action_campaign" model="ir.actions.act_window">
+        <field name="name">Expiry campaigns</field><field name="res_model">leave.expiry.campaign</field>
+        <field name="view_mode">list,form</field>
+    </record>
+    <record id="action_notice" model="ir.actions.act_window">
+        <field name="name">Leave notices</field><field name="res_model">leave.expiry.notice</field>
+        <field name="view_mode">list,form</field>
+    </record>
+    <menuitem id="menu_notice" name="Leave notices" parent="hr_holidays.menu_hr_holidays_root"
+        action="action_notice" sequence="65" groups="base.group_user"/>
+    <menuitem id="menu_campaign" name="Expiry campaigns" parent="hr_holidays.menu_hr_holidays_root"
+        action="action_campaign" sequence="66" groups="hr_holidays.group_hr_holidays_user"/>
+</odoo>
