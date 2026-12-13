@@ -1,0 +1,13 @@
+id,name,model_id:id,group_id:id,perm_read,perm_write,perm_create,perm_unlink
+access_campaign_officer,leave.expiry.campaign officer,model_leave_expiry_campaign,hr_holidays.group_hr_holidays_user,1,1,1,0
+access_campaign_admin,leave.expiry.campaign admin,model_leave_expiry_campaign,hr_holidays.group_hr_holidays_manager,1,1,1,1
+access_notice_officer,leave.expiry.notice officer,model_leave_expiry_notice,hr_holidays.group_hr_holidays_user,1,0,0,0
+access_notice_admin,leave.expiry.notice admin,model_leave_expiry_notice,hr_holidays.group_hr_holidays_manager,1,0,0,0
+access_notice_staff,leave.expiry.notice staff,model_leave_expiry_notice,base.group_user,1,0,0,0
+access_event_officer,leave.expiry.event officer,model_leave_expiry_event,hr_holidays.group_hr_holidays_user,1,0,0,0
+access_event_admin,leave.expiry.event admin,model_leave_expiry_event,hr_holidays.group_hr_holidays_manager,1,0,0,0
+access_coverage_officer,leave.expiry.coverage officer,model_leave_expiry_coverage,hr_holidays.group_hr_holidays_user,1,0,0,0
+access_coverage_admin,leave.expiry.coverage admin,model_leave_expiry_coverage,hr_holidays.group_hr_holidays_manager,1,0,0,0
+access_handover_officer,leave.expiry.handover officer,model_leave_expiry_handover,hr_holidays.group_hr_holidays_user,1,1,1,1
+access_handover_admin,leave.expiry.handover admin,model_leave_expiry_handover,hr_holidays.group_hr_holidays_manager,1,1,1,1
+access_slot_admin,leave.expiry.slot admin,model_leave_expiry_slot,hr_holidays.group_hr_holidays_manager,1,0,0,0

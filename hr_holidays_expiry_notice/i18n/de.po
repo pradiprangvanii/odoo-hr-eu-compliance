@@ -1,0 +1,1078 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* hr_holidays_expiry_notice
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 19.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-13 16:09+0000\n"
+"PO-Revision-Date: 2026-12-13 16:09+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: \n"
+
+#. module: hr_holidays_expiry_notice
+#. odoo-python
+#: code:addons/hr_holidays_expiry_notice/models/notice.py:0
+msgid "%(left)s %(unit)s left, %(risk)s expiring"
+msgstr "%(left)s %(unit)s übrig, davon %(risk)s vom Verfall betroffen"
+
+#. module: hr_holidays_expiry_notice
+#. odoo-python
+#: code:addons/hr_holidays_expiry_notice/models/campaign.py:0
+msgid "A Time Off administrator must approve this action."
+msgstr "Die Zeitverwaltung muss diese Aktion genehmigen."
+
+#. module: hr_holidays_expiry_notice
+#. odoo-python
+#: code:addons/hr_holidays_expiry_notice/models/notice.py:0
+msgid "A Time Off officer must review the replacement."
+msgstr "Eine zuständige Person für Abwesenheiten muss den Ersatz prüfen."
+
+#. module: hr_holidays_expiry_notice
+#: model:ir.model.fields,field_description:hr_holidays_expiry_notice.field_leave_expiry_campaign__message_needaction
+msgid "Action Needed"
+msgstr "Aktion erforderlich"
+
+#. module: hr_holidays_expiry_notice
+#: model_terms:ir.ui.view,arch_db:hr_holidays_expiry_notice.campaign_form
+msgid "Activate"
+msgstr "Aktivieren"
+
+#. module: hr_holidays_expiry_notice
+#: model:ir.model.fields.selection,name:hr_holidays_expiry_notice.selection__leave_expiry_campaign__state__active
+msgid "Active"
+msgstr "Aktiv"
+
+#. module: hr_holidays_expiry_notice
+#: model:ir.model,name:hr_holidays_expiry_notice.model_leave_expiry_slot
+msgid "Active leave expiry campaign reservation"
+msgstr "Reservierung für eine aktive Urlaubsverfallskampagne"
+
+#. module: hr_holidays_expiry_notice
+#: model:ir.model.fields,field_description:hr_holidays_expiry_notice.field_leave_expiry_campaign__activity_ids
+msgid "Activities"
+msgstr "Aktivitäten"
+
+#. module: hr_holidays_expiry_notice
+#: model:ir.model.fields,field_description:hr_holidays_expiry_notice.field_leave_expiry_campaign__activity_exception_decoration
+msgid "Activity Exception Decoration"
+msgstr "Markierung für Aktivitätsausnahmen"
+
+#. module: hr_holidays_expiry_notice
+#: model:ir.model.fields,field_description:hr_holidays_expiry_notice.field_leave_expiry_campaign__activity_state
+msgid "Activity State"
+msgstr "Aktivitätsstatus"
+
+#. module: hr_holidays_expiry_notice
+#: model:ir.model.fields,field_description:hr_holidays_expiry_notice.field_leave_expiry_campaign__activity_type_icon
+msgid "Activity Type Icon"
+msgstr "Symbol der Aktivitätsart"
+
+#. module: hr_holidays_expiry_notice
+#: model:ir.model.fields,field_description:hr_holidays_expiry_notice.field_leave_expiry_event__actor_id
+msgid "Actor"
+msgstr "Ausführende Person"
+
+#. module: hr_holidays_expiry_notice
+#. odoo-python
+#: code:addons/hr_holidays_expiry_notice/models/campaign.py:0
+msgid "An active campaign already covers these dates and types."
+msgstr ""
+"Eine aktive Kampagne deckt diese Termine und Abwesenheitsarten bereits ab."
+
+#. module: hr_holidays_expiry_notice
+#: model_terms:ir.ui.view,arch_db:hr_holidays_expiry_notice.campaign_form
+msgid "Annual leave"
+msgstr "Jahresurlaub"
+
+#. module: hr_holidays_expiry_notice
+#. odoo-python
+#: code:addons/hr_holidays_expiry_notice/models/notice.py:0
+msgid "Archived notices cannot be changed."
+msgstr "Archivierte Hinweise können nicht geändert werden."
+
+#. module: hr_holidays_expiry_notice
+#. odoo-python
+#: code:addons/hr_holidays_expiry_notice/models/notice.py:0
+msgid "Archived notices cannot be deleted."
+msgstr "Archivierte Hinweise können nicht gelöscht werden."
+
+#. module: hr_holidays_expiry_notice
+#: model:ir.model.fields,field_description:hr_holidays_expiry_notice.field_leave_expiry_notice__as_of
+msgid "As Of"
+msgstr "Stand"
+
+#. module: hr_holidays_expiry_notice
+#. odoo-python
+#: code:addons/hr_holidays_expiry_notice/models/notice.py:0
+msgid "As of"
+msgstr "Stand"
+
+#. module: hr_holidays_expiry_notice
+#. odoo-python
+#: code:addons/hr_holidays_expiry_notice/models/campaign.py:0
+msgid "Assign a Time Off officer."
+msgstr "Weisen Sie eine für Abwesenheiten zuständige Person zu."
+
+#. module: hr_holidays_expiry_notice
+#: model:ir.model.fields,field_description:hr_holidays_expiry_notice.field_leave_expiry_campaign__message_attachment_count
+msgid "Attachment Count"
+msgstr "Anzahl der Anhänge"
+
+#. module: hr_holidays_expiry_notice
+#: model:ir.model.fields.selection,name:hr_holidays_expiry_notice.selection__leave_expiry_notice__status__paper
+msgid "Awaiting handover"
+msgstr "Übergabe ausstehend"
+
+#. module: hr_holidays_expiry_notice
+#: model:ir.model.fields,field_description:hr_holidays_expiry_notice.field_leave_expiry_notice__body
+msgid "Body"
+msgstr "Inhalt"
+
+#. module: hr_holidays_expiry_notice
+#: model:ir.model.fields.selection,name:hr_holidays_expiry_notice.selection__leave_expiry_event__kind__bounced
+#: model:ir.model.fields.selection,name:hr_holidays_expiry_notice.selection__leave_expiry_notice__status__bounced
+msgid "Bounced"
+msgstr "Unzustellbar"
+
+#. module: hr_holidays_expiry_notice
+#: model:ir.model.fields,field_description:hr_holidays_expiry_notice.field_leave_expiry_coverage__campaign_id
+#: model:ir.model.fields,field_description:hr_holidays_expiry_notice.field_leave_expiry_notice__campaign_id
+#: model:ir.model.fields,field_description:hr_holidays_expiry_notice.field_leave_expiry_slot__campaign_id
+msgid "Campaign"
+msgstr "Kampagne"
+
+#. module: hr_holidays_expiry_notice
+#: model:ir.model.fields,field_description:hr_holidays_expiry_notice.field_leave_expiry_notice__can_confirm
+msgid "Can Confirm"
+msgstr "Kann bestätigen"
+
+#. module: hr_holidays_expiry_notice
+#: model_terms:ir.ui.view,arch_db:hr_holidays_expiry_notice.handover_form
+msgid "Cancel"
+msgstr "Abbrechen"
+
+#. module: hr_holidays_expiry_notice
+#: model:ir.model.fields,field_description:hr_holidays_expiry_notice.field_leave_expiry_notice__channel
+msgid "Channel"
+msgstr "Versandweg"
+
+#. module: hr_holidays_expiry_notice
+#. odoo-python
+#: code:addons/hr_holidays_expiry_notice/models/campaign.py:0
+msgid "Check dates, year, reminder, warning and retention periods."
+msgstr ""
+"Prüfen Sie Datum, Jahr, Erinnerungsfrist, Vorwarnzeit und "
+"Aufbewahrungsfrist."
+
+#. module: hr_holidays_expiry_notice
+#: model_terms:ir.ui.view,arch_db:hr_holidays_expiry_notice.campaign_form
+msgid "Check email results"
+msgstr "E-Mail-Status prüfen"
+
+#. module: hr_holidays_expiry_notice
+#: model_terms:ir.ui.view,arch_db:hr_holidays_expiry_notice.notice_form
+msgid ""
+"Check previous delivery first. Replace this notice with current figures?"
+msgstr ""
+"Prüfen Sie zuerst die bisherige Zustellung. Diesen Hinweis mit aktuellen "
+"Werten ersetzen?"
+
+#. module: hr_holidays_expiry_notice
+#: model:ir.model.fields,field_description:hr_holidays_expiry_notice.field_leave_expiry_coverage__checked_on
+msgid "Checked On"
+msgstr "Geprüft am"
+
+#. module: hr_holidays_expiry_notice
+#: model_terms:ir.ui.view,arch_db:hr_holidays_expiry_notice.campaign_form
+msgid "Close"
+msgstr "Schließen"
+
+#. module: hr_holidays_expiry_notice
+#: model_terms:ir.ui.view,arch_db:hr_holidays_expiry_notice.campaign_form
+msgid "Close this campaign and start retention?"
+msgstr "Kampagne schließen und Aufbewahrungsfrist starten?"
+
+#. module: hr_holidays_expiry_notice
+#: model:ir.model.fields.selection,name:hr_holidays_expiry_notice.selection__leave_expiry_campaign__state__closed
+msgid "Closed"
+msgstr "Geschlossen"
+
+#. module: hr_holidays_expiry_notice
+#: model:ir.model.fields,field_description:hr_holidays_expiry_notice.field_leave_expiry_campaign__closed_on
+msgid "Closed On"
+msgstr "Geschlossen am"
+
+#. module: hr_holidays_expiry_notice
+#: model:ir.model.fields,field_description:hr_holidays_expiry_notice.field_leave_expiry_campaign__company_id
+#: model:ir.model.fields,field_description:hr_holidays_expiry_notice.field_leave_expiry_coverage__company_id
+#: model:ir.model.fields,field_description:hr_holidays_expiry_notice.field_leave_expiry_event__company_id
+#: model:ir.model.fields,field_description:hr_holidays_expiry_notice.field_leave_expiry_handover__company_id
+#: model:ir.model.fields,field_description:hr_holidays_expiry_notice.field_leave_expiry_notice__company_id
+#: model:ir.model.fields,field_description:hr_holidays_expiry_notice.field_leave_expiry_slot__company_id
+msgid "Company"
+msgstr "Unternehmen"
+
+#. module: hr_holidays_expiry_notice
+#. odoo-python
+#: code:addons/hr_holidays_expiry_notice/models/campaign.py:0
+msgid "Complete the wording in both languages."
+msgstr "Vervollständigen Sie die Texte in beiden Sprachen."
+
+#. module: hr_holidays_expiry_notice
+#: model_terms:ir.ui.view,arch_db:hr_holidays_expiry_notice.notice_form
+msgid "Confirm receipt"
+msgstr "Erhalt bestätigen"
+
+#. module: hr_holidays_expiry_notice
+#: model:ir.model.fields.selection,name:hr_holidays_expiry_notice.selection__leave_expiry_event__kind__confirmed
+#: model:ir.model.fields.selection,name:hr_holidays_expiry_notice.selection__leave_expiry_notice__status__confirmed
+msgid "Confirmed"
+msgstr "Bestätigt"
+
+#. module: hr_holidays_expiry_notice
+#: model:ir.model.fields,field_description:hr_holidays_expiry_notice.field_leave_expiry_notice__confirmed_at
+msgid "Confirmed At"
+msgstr "Bestätigt am"
+
+#. module: hr_holidays_expiry_notice
+#: model:ir.model.fields,field_description:hr_holidays_expiry_notice.field_leave_expiry_campaign__coverage_ids
+#: model_terms:ir.ui.view,arch_db:hr_holidays_expiry_notice.campaign_form
+msgid "Coverage"
+msgstr "Abdeckung"
+
+#. module: hr_holidays_expiry_notice
+#: model:ir.model.fields,field_description:hr_holidays_expiry_notice.field_leave_expiry_campaign__create_uid
+#: model:ir.model.fields,field_description:hr_holidays_expiry_notice.field_leave_expiry_coverage__create_uid
+#: model:ir.model.fields,field_description:hr_holidays_expiry_notice.field_leave_expiry_event__create_uid
+#: model:ir.model.fields,field_description:hr_holidays_expiry_notice.field_leave_expiry_handover__create_uid
+#: model:ir.model.fields,field_description:hr_holidays_expiry_notice.field_leave_expiry_notice__create_uid
+#: model:ir.model.fields,field_description:hr_holidays_expiry_notice.field_leave_expiry_slot__create_uid
+msgid "Created by"
+msgstr "Erstellt von"
+
+#. module: hr_holidays_expiry_notice
+#: model:ir.model.fields,field_description:hr_holidays_expiry_notice.field_leave_expiry_campaign__create_date
+#: model:ir.model.fields,field_description:hr_holidays_expiry_notice.field_leave_expiry_coverage__create_date
+#: model:ir.model.fields,field_description:hr_holidays_expiry_notice.field_leave_expiry_event__create_date
+#: model:ir.model.fields,field_description:hr_holidays_expiry_notice.field_leave_expiry_handover__create_date
+#: model:ir.model.fields,field_description:hr_holidays_expiry_notice.field_leave_expiry_notice__create_date
+#: model:ir.model.fields,field_description:hr_holidays_expiry_notice.field_leave_expiry_slot__create_date
+msgid "Created on"
+msgstr "Erstellt am"
+
+#. module: hr_holidays_expiry_notice
+#: model:ir.model.fields,field_description:hr_holidays_expiry_notice.field_leave_expiry_campaign__cursor_id
+msgid "Cursor"
+msgstr "Position"
+
+#. module: hr_holidays_expiry_notice
+#: model:ir.model.fields,field_description:hr_holidays_expiry_notice.field_leave_expiry_campaign__cutoff
+#: model:ir.model.fields,field_description:hr_holidays_expiry_notice.field_leave_expiry_notice__cutoff
+#: model:ir.model.fields,field_description:hr_holidays_expiry_notice.field_leave_expiry_slot__cutoff
+msgid "Cutoff"
+msgstr "Verfallsdatum"
+
+#. module: hr_holidays_expiry_notice
+#: model:ir.model.fields,field_description:hr_holidays_expiry_notice.field_leave_expiry_handover__day
+msgid "Day"
+msgstr "Tag"
+
+#. module: hr_holidays_expiry_notice
+#: model:ir.model.fields.selection,name:hr_holidays_expiry_notice.selection__leave_expiry_coverage__unit__day
+msgid "Days"
+msgstr "Tage"
+
+#. module: hr_holidays_expiry_notice
+#: model:ir.model.fields,field_description:hr_holidays_expiry_notice.field_leave_expiry_notice__department
+msgid "Department"
+msgstr "Abteilung"
+
+#. module: hr_holidays_expiry_notice
+#: model:ir.model.fields,field_description:hr_holidays_expiry_notice.field_leave_expiry_notice__digest
+msgid "Digest"
+msgstr "Prüfsumme"
+
+#. module: hr_holidays_expiry_notice
+#: model:ir.model.fields.selection,name:hr_holidays_expiry_notice.selection__leave_expiry_event__kind__unknown
+#: model:ir.model.fields.selection,name:hr_holidays_expiry_notice.selection__leave_expiry_notice__status__unknown
+msgid "Dispatch unknown"
+msgstr "Versand ungeklärt"
+
+#. module: hr_holidays_expiry_notice
+#: model:ir.model.fields,field_description:hr_holidays_expiry_notice.field_leave_expiry_campaign__display_name
+#: model:ir.model.fields,field_description:hr_holidays_expiry_notice.field_leave_expiry_coverage__display_name
+#: model:ir.model.fields,field_description:hr_holidays_expiry_notice.field_leave_expiry_event__display_name
+#: model:ir.model.fields,field_description:hr_holidays_expiry_notice.field_leave_expiry_handover__display_name
+#: model:ir.model.fields,field_description:hr_holidays_expiry_notice.field_leave_expiry_notice__display_name
+#: model:ir.model.fields,field_description:hr_holidays_expiry_notice.field_leave_expiry_slot__display_name
+#: model:ir.model.fields,field_description:hr_holidays_expiry_notice.field_mail_mail__display_name
+msgid "Display Name"
+msgstr "Anzeigename"
+
+#. module: hr_holidays_expiry_notice
+#: model:ir.model.fields.selection,name:hr_holidays_expiry_notice.selection__leave_expiry_campaign__state__draft
+msgid "Draft"
+msgstr "Entwurf"
+
+#. module: hr_holidays_expiry_notice
+#: model:ir.model.fields.selection,name:hr_holidays_expiry_notice.selection__leave_expiry_notice__channel__email
+msgid "Email"
+msgstr "E-Mail"
+
+#. module: hr_holidays_expiry_notice
+#: model:ir.model.fields,field_description:hr_holidays_expiry_notice.field_leave_expiry_coverage__employee_id
+#: model:ir.model.fields,field_description:hr_holidays_expiry_notice.field_leave_expiry_notice__employee_id
+msgid "Employee"
+msgstr "Mitarbeiter"
+
+#. module: hr_holidays_expiry_notice
+#: model_terms:ir.ui.view,arch_db:hr_holidays_expiry_notice.campaign_form
+msgid "English"
+msgstr "Englisch"
+
+#. module: hr_holidays_expiry_notice
+#. odoo-python
+#: code:addons/hr_holidays_expiry_notice/models/handover.py:0
+msgid "Enter the actual handover date and method during the campaign."
+msgstr ""
+"Geben Sie während der Kampagne das tatsächliche Übergabedatum und die Art "
+"der Übergabe an."
+
+#. module: hr_holidays_expiry_notice
+#: model:ir.model.fields,field_description:hr_holidays_expiry_notice.field_leave_expiry_notice__event_ids
+msgid "Event"
+msgstr "Ereignis"
+
+#. module: hr_holidays_expiry_notice
+#: model:ir.model.fields,field_description:hr_holidays_expiry_notice.field_leave_expiry_event__occurred_at
+msgid "Event time"
+msgstr "Zeitpunkt des Ereignisses"
+
+#. module: hr_holidays_expiry_notice
+#. odoo-python
+#: code:addons/hr_holidays_expiry_notice/models/event.py:0
+msgid "Evidence cannot be changed."
+msgstr "Nachweise können nicht geändert werden."
+
+#. module: hr_holidays_expiry_notice
+#. odoo-python
+#: code:addons/hr_holidays_expiry_notice/models/event.py:0
+msgid "Evidence cannot be deleted."
+msgstr "Nachweise können nicht gelöscht werden."
+
+#. module: hr_holidays_expiry_notice
+#: model:ir.model.fields,field_description:hr_holidays_expiry_notice.field_leave_expiry_coverage__risk
+msgid "Expiring"
+msgstr "Vom Verfall betroffen"
+
+#. module: hr_holidays_expiry_notice
+#: model:ir.actions.act_window,name:hr_holidays_expiry_notice.action_campaign
+#: model:ir.ui.menu,name:hr_holidays_expiry_notice.menu_campaign
+msgid "Expiry campaigns"
+msgstr "Hinweiskampagnen"
+
+#. module: hr_holidays_expiry_notice
+#. odoo-python
+#: code:addons/hr_holidays_expiry_notice/models/notice.py:0
+msgid "Expiry date"
+msgstr "Verfallsdatum"
+
+#. module: hr_holidays_expiry_notice
+#: model:ir.model.fields.selection,name:hr_holidays_expiry_notice.selection__leave_expiry_event__kind__failed
+msgid "Failed"
+msgstr "Fehlgeschlagen"
+
+#. module: hr_holidays_expiry_notice
+#: model:ir.model.fields,field_description:hr_holidays_expiry_notice.field_leave_expiry_notice__figures
+msgid "Figures"
+msgstr "Urlaubswerte"
+
+#. module: hr_holidays_expiry_notice
+#: model:ir.model.fields,field_description:hr_holidays_expiry_notice.field_leave_expiry_notice__filename
+msgid "Filename"
+msgstr "Dateiname"
+
+#. module: hr_holidays_expiry_notice
+#: model:ir.model.fields,field_description:hr_holidays_expiry_notice.field_leave_expiry_campaign__message_follower_ids
+msgid "Followers"
+msgstr "Abonnenten"
+
+#. module: hr_holidays_expiry_notice
+#: model:ir.model.fields,field_description:hr_holidays_expiry_notice.field_leave_expiry_campaign__message_partner_ids
+msgid "Followers (Partners)"
+msgstr "Abonnenten (Partner)"
+
+#. module: hr_holidays_expiry_notice
+#: model:ir.model.fields,help:hr_holidays_expiry_notice.field_leave_expiry_campaign__activity_type_icon
+msgid "Font awesome icon e.g. fa-tasks"
+msgstr "Font-Awesome-Symbol, z. B. fa-tasks"
+
+#. module: hr_holidays_expiry_notice
+#: model_terms:ir.ui.view,arch_db:hr_holidays_expiry_notice.campaign_form
+msgid "German"
+msgstr "Deutsch"
+
+#. module: hr_holidays_expiry_notice
+#: model:ir.model.fields.selection,name:hr_holidays_expiry_notice.selection__leave_expiry_event__kind__handed
+#: model:ir.model.fields.selection,name:hr_holidays_expiry_notice.selection__leave_expiry_notice__status__handed
+msgid "Handed over"
+msgstr "Übergeben"
+
+#. module: hr_holidays_expiry_notice
+#: model:ir.model.fields,field_description:hr_holidays_expiry_notice.field_leave_expiry_campaign__has_message
+msgid "Has Message"
+msgstr "Hat Nachricht"
+
+#. module: hr_holidays_expiry_notice
+#: model_terms:ir.ui.view,arch_db:hr_holidays_expiry_notice.notice_form
+msgid "Have you verified that this email bounced?"
+msgstr "Haben Sie geprüft, dass diese E-Mail unzustellbar war?"
+
+#. module: hr_holidays_expiry_notice
+#: model:ir.model.fields.selection,name:hr_holidays_expiry_notice.selection__leave_expiry_coverage__unit__hour
+msgid "Hours"
+msgstr "Stunden"
+
+#. module: hr_holidays_expiry_notice
+#. odoo-python
+#: code:addons/hr_holidays_expiry_notice/models/campaign.py:0
+msgid "I confirm receipt of this notice."
+msgstr "Ich bestätige den Erhalt dieses Hinweises."
+
+#. module: hr_holidays_expiry_notice
+#: model:ir.model.fields,field_description:hr_holidays_expiry_notice.field_leave_expiry_campaign__id
+#: model:ir.model.fields,field_description:hr_holidays_expiry_notice.field_leave_expiry_coverage__id
+#: model:ir.model.fields,field_description:hr_holidays_expiry_notice.field_leave_expiry_event__id
+#: model:ir.model.fields,field_description:hr_holidays_expiry_notice.field_leave_expiry_handover__id
+#: model:ir.model.fields,field_description:hr_holidays_expiry_notice.field_leave_expiry_notice__id
+#: model:ir.model.fields,field_description:hr_holidays_expiry_notice.field_leave_expiry_slot__id
+#: model:ir.model.fields,field_description:hr_holidays_expiry_notice.field_mail_mail__id
+msgid "ID"
+msgstr ""
+
+#. module: hr_holidays_expiry_notice
+#: model:ir.model.fields,field_description:hr_holidays_expiry_notice.field_leave_expiry_campaign__activity_exception_icon
+msgid "Icon"
+msgstr "Symbol"
+
+#. module: hr_holidays_expiry_notice
+#: model:ir.model.fields,help:hr_holidays_expiry_notice.field_leave_expiry_campaign__activity_exception_icon
+msgid "Icon to indicate an exception activity."
+msgstr "Symbol für eine Aktivitätsausnahme."
+
+#. module: hr_holidays_expiry_notice
+#: model:ir.model.fields,help:hr_holidays_expiry_notice.field_leave_expiry_campaign__message_needaction
+msgid "If checked, new messages require your attention."
+msgstr "Bei gesetztem Häkchen erfordern neue Nachrichten Ihre Aufmerksamkeit."
+
+#. module: hr_holidays_expiry_notice
+#: model:ir.model.fields,help:hr_holidays_expiry_notice.field_leave_expiry_campaign__message_has_error
+#: model:ir.model.fields,help:hr_holidays_expiry_notice.field_leave_expiry_campaign__message_has_sms_error
+msgid "If checked, some messages have a delivery error."
+msgstr "Bei gesetztem Häkchen liegen Zustellfehler vor."
+
+#. module: hr_holidays_expiry_notice
+#: model:ir.model.fields.selection,name:hr_holidays_expiry_notice.selection__leave_expiry_notice__purpose__initial
+msgid "Initial"
+msgstr "Ersthinweis"
+
+#. module: hr_holidays_expiry_notice
+#: model:ir.model.fields,field_description:hr_holidays_expiry_notice.field_leave_expiry_campaign__message_is_follower
+msgid "Is Follower"
+msgstr "Ist Abonnent"
+
+#. module: hr_holidays_expiry_notice
+#: model:ir.model.fields,field_description:hr_holidays_expiry_notice.field_leave_expiry_notice__wave
+msgid "Issue sequence"
+msgstr "Laufende Nummer"
+
+#. module: hr_holidays_expiry_notice
+#: model_terms:ir.ui.view,arch_db:hr_holidays_expiry_notice.notice_form
+msgid "Issue updated paper copy"
+msgstr "Aktualisierte Papierfassung erstellen"
+
+#. module: hr_holidays_expiry_notice
+#. odoo-python
+#: code:addons/hr_holidays_expiry_notice/models/campaign.py:0
+msgid "Keep activated campaigns."
+msgstr "Aktivierte Kampagnen müssen erhalten bleiben."
+
+#. module: hr_holidays_expiry_notice
+#: model:ir.model.fields,field_description:hr_holidays_expiry_notice.field_leave_expiry_event__kind
+msgid "Kind"
+msgstr "Art"
+
+#. module: hr_holidays_expiry_notice
+#: model:ir.model.fields,field_description:hr_holidays_expiry_notice.field_leave_expiry_coverage__label
+msgid "Label"
+msgstr "Bezeichnung"
+
+#. module: hr_holidays_expiry_notice
+#: model:ir.model.fields,field_description:hr_holidays_expiry_notice.field_leave_expiry_campaign__write_uid
+#: model:ir.model.fields,field_description:hr_holidays_expiry_notice.field_leave_expiry_coverage__write_uid
+#: model:ir.model.fields,field_description:hr_holidays_expiry_notice.field_leave_expiry_event__write_uid
+#: model:ir.model.fields,field_description:hr_holidays_expiry_notice.field_leave_expiry_handover__write_uid
+#: model:ir.model.fields,field_description:hr_holidays_expiry_notice.field_leave_expiry_notice__write_uid
+#: model:ir.model.fields,field_description:hr_holidays_expiry_notice.field_leave_expiry_slot__write_uid
+msgid "Last Updated by"
+msgstr "Zuletzt aktualisiert von"
+
+#. module: hr_holidays_expiry_notice
+#: model:ir.model.fields,field_description:hr_holidays_expiry_notice.field_leave_expiry_campaign__write_date
+#: model:ir.model.fields,field_description:hr_holidays_expiry_notice.field_leave_expiry_coverage__write_date
+#: model:ir.model.fields,field_description:hr_holidays_expiry_notice.field_leave_expiry_event__write_date
+#: model:ir.model.fields,field_description:hr_holidays_expiry_notice.field_leave_expiry_handover__write_date
+#: model:ir.model.fields,field_description:hr_holidays_expiry_notice.field_leave_expiry_notice__write_date
+#: model:ir.model.fields,field_description:hr_holidays_expiry_notice.field_leave_expiry_slot__write_date
+msgid "Last Updated on"
+msgstr "Zuletzt aktualisiert am"
+
+#. module: hr_holidays_expiry_notice
+#: model:ir.ui.menu,name:hr_holidays_expiry_notice.menu_expiry_root
+msgid "Leave Expiry"
+msgstr "Urlaubsverfall"
+
+#. module: hr_holidays_expiry_notice
+#: model:ir.model,name:hr_holidays_expiry_notice.model_leave_expiry_campaign
+msgid "Leave expiry campaign"
+msgstr "Kampagne zum Urlaubsverfall"
+
+#. module: hr_holidays_expiry_notice
+#: model:ir.model,name:hr_holidays_expiry_notice.model_leave_expiry_coverage
+msgid "Leave expiry coverage"
+msgstr "Abdeckung der Urlaubshinweise"
+
+#. module: hr_holidays_expiry_notice
+#. odoo-python
+#: code:addons/hr_holidays_expiry_notice/models/notice.py:0
+msgid "Leave expiry notice"
+msgstr "Hinweis zum Urlaubsverfall"
+
+#. module: hr_holidays_expiry_notice
+#: model:ir.model,name:hr_holidays_expiry_notice.model_leave_expiry_event
+msgid "Leave notice evidence"
+msgstr "Nachweis des Urlaubshinweises"
+
+#. module: hr_holidays_expiry_notice
+#: model:ir.actions.act_window,name:hr_holidays_expiry_notice.action_notice
+#: model:ir.ui.menu,name:hr_holidays_expiry_notice.menu_notice
+msgid "Leave notices"
+msgstr "Urlaubshinweise"
+
+#. module: hr_holidays_expiry_notice
+#: model:ir.model.fields,field_description:hr_holidays_expiry_notice.field_leave_expiry_notice__mail_checked
+msgid "Mail Checked"
+msgstr "E-Mail geprüft"
+
+#. module: hr_holidays_expiry_notice
+#: model:ir.model.fields,field_description:hr_holidays_expiry_notice.field_leave_expiry_notice__mail_ref
+msgid "Mail Ref"
+msgstr "E-Mail-Referenz"
+
+#. module: hr_holidays_expiry_notice
+#: model:ir.model.fields.selection,name:hr_holidays_expiry_notice.selection__leave_expiry_notice__status__failed
+msgid "Mail failed"
+msgstr "E-Mail fehlgeschlagen"
+
+#. module: hr_holidays_expiry_notice
+#: model:ir.model.fields,field_description:hr_holidays_expiry_notice.field_leave_expiry_campaign__message_has_error
+msgid "Message Delivery error"
+msgstr "Fehler bei der Nachrichtenzustellung"
+
+#. module: hr_holidays_expiry_notice
+#: model:ir.model.fields,field_description:hr_holidays_expiry_notice.field_leave_expiry_campaign__message_ids
+msgid "Messages"
+msgstr "Nachrichten"
+
+#. module: hr_holidays_expiry_notice
+#: model:ir.model.fields,field_description:hr_holidays_expiry_notice.field_leave_expiry_event__method
+#: model:ir.model.fields,field_description:hr_holidays_expiry_notice.field_leave_expiry_handover__method
+msgid "Method"
+msgstr "Methode"
+
+#. module: hr_holidays_expiry_notice
+#: model:ir.model.fields,field_description:hr_holidays_expiry_notice.field_leave_expiry_campaign__my_activity_date_deadline
+msgid "My Activity Deadline"
+msgstr "Frist meiner Aktivität"
+
+#. module: hr_holidays_expiry_notice
+#: model:ir.model.fields,field_description:hr_holidays_expiry_notice.field_leave_expiry_campaign__name
+#: model:ir.model.fields,field_description:hr_holidays_expiry_notice.field_leave_expiry_notice__name
+msgid "Name"
+msgstr ""
+
+#. module: hr_holidays_expiry_notice
+#: model:ir.model.fields.selection,name:hr_holidays_expiry_notice.selection__leave_expiry_coverage__status__review
+msgid "Needs review"
+msgstr "Prüfung erforderlich"
+
+#. module: hr_holidays_expiry_notice
+#: model:ir.model.fields,field_description:hr_holidays_expiry_notice.field_leave_expiry_campaign__activity_calendar_event_id
+msgid "Next Activity Calendar Event"
+msgstr "Nächster Kalendertermin"
+
+#. module: hr_holidays_expiry_notice
+#: model:ir.model.fields,field_description:hr_holidays_expiry_notice.field_leave_expiry_campaign__activity_date_deadline
+msgid "Next Activity Deadline"
+msgstr "Frist der nächsten Aktivität"
+
+#. module: hr_holidays_expiry_notice
+#: model:ir.model.fields,field_description:hr_holidays_expiry_notice.field_leave_expiry_campaign__activity_summary
+msgid "Next Activity Summary"
+msgstr "Zusammenfassung der nächsten Aktivität"
+
+#. module: hr_holidays_expiry_notice
+#: model:ir.model.fields,field_description:hr_holidays_expiry_notice.field_leave_expiry_campaign__activity_type_id
+msgid "Next Activity Type"
+msgstr "Nächste Aktivitätsart"
+
+#. module: hr_holidays_expiry_notice
+#: model:ir.model.fields.selection,name:hr_holidays_expiry_notice.selection__leave_expiry_coverage__status__safe
+msgid "No expiry"
+msgstr "Kein Verfall"
+
+#. module: hr_holidays_expiry_notice
+#. odoo-python
+#: code:addons/hr_holidays_expiry_notice/models/notice.py:0
+msgid "No leave shown here is at risk on this date."
+msgstr ""
+"An diesem Datum droht kein Verfall der hier aufgeführten Urlaubstage oder "
+"Stunden."
+
+#. module: hr_holidays_expiry_notice
+#: model:ir.model.fields,field_description:hr_holidays_expiry_notice.field_leave_expiry_campaign__notice_ids
+#: model:ir.model.fields,field_description:hr_holidays_expiry_notice.field_leave_expiry_event__notice_id
+#: model:ir.model.fields,field_description:hr_holidays_expiry_notice.field_leave_expiry_handover__notice_id
+msgid "Notice"
+msgstr "Hinweis"
+
+#. module: hr_holidays_expiry_notice
+#: model_terms:ir.ui.view,arch_db:hr_holidays_expiry_notice.campaign_form
+msgid "Notices"
+msgstr "Hinweise"
+
+#. module: hr_holidays_expiry_notice
+#: model:ir.model.fields,field_description:hr_holidays_expiry_notice.field_leave_expiry_campaign__message_needaction_counter
+msgid "Number of Actions"
+msgstr "Anzahl der Aktionen"
+
+#. module: hr_holidays_expiry_notice
+#: model:ir.model.fields,field_description:hr_holidays_expiry_notice.field_leave_expiry_campaign__message_has_error_counter
+msgid "Number of errors"
+msgstr "Anzahl der Fehler"
+
+#. module: hr_holidays_expiry_notice
+#: model:ir.model.fields,help:hr_holidays_expiry_notice.field_leave_expiry_campaign__message_needaction_counter
+msgid "Number of messages requiring action"
+msgstr "Anzahl der Nachrichten mit Handlungsbedarf"
+
+#. module: hr_holidays_expiry_notice
+#: model:ir.model.fields,help:hr_holidays_expiry_notice.field_leave_expiry_campaign__message_has_error_counter
+msgid "Number of messages with delivery error"
+msgstr "Anzahl der Nachrichten mit Zustellfehler"
+
+#. module: hr_holidays_expiry_notice
+#: model:ir.model.fields,field_description:hr_holidays_expiry_notice.field_leave_expiry_event__occurred_on
+msgid "Occurred On"
+msgstr "Ereignisdatum"
+
+#. module: hr_holidays_expiry_notice
+#. odoo-python
+#: code:addons/hr_holidays_expiry_notice/models/campaign.py:0
+msgid "Only administrators can change a retention hold."
+msgstr "Nur Administratoren können die Löschsperre ändern."
+
+#. module: hr_holidays_expiry_notice
+#. odoo-python
+#: code:addons/hr_holidays_expiry_notice/models/notice.py:0
+msgid "Only an administrator can record a returned email."
+msgstr "Nur die Administration kann eine unzustellbare E-Mail erfassen."
+
+#. module: hr_holidays_expiry_notice
+#. odoo-python
+#: code:addons/hr_holidays_expiry_notice/models/campaign.py:0
+msgid "Only drafts can be edited."
+msgstr "Nur Entwürfe können bearbeitet werden."
+
+#. module: hr_holidays_expiry_notice
+#. odoo-python
+#: code:addons/hr_holidays_expiry_notice/models/notice.py:0
+msgid "Only the recipient can confirm an issued notice."
+msgstr ""
+"Nur der Empfänger kann den Erhalt eines übermittelten Hinweises bestätigen."
+
+#. module: hr_holidays_expiry_notice
+#: model:ir.model,name:hr_holidays_expiry_notice.model_mail_mail
+msgid "Outgoing Mails"
+msgstr "Ausgehende E-Mails"
+
+#. module: hr_holidays_expiry_notice
+#: model:ir.model.fields.selection,name:hr_holidays_expiry_notice.selection__leave_expiry_coverage__status__due
+msgid "Outstanding"
+msgstr "Ausstehend"
+
+#. module: hr_holidays_expiry_notice
+#: model:ir.model.fields,field_description:hr_holidays_expiry_notice.field_leave_expiry_campaign__owner_id
+msgid "Owner"
+msgstr "Verantwortlich"
+
+#. module: hr_holidays_expiry_notice
+#. odoo-python
+#: code:addons/hr_holidays_expiry_notice/models/notice.py:0
+msgid "PDF cannot display all characters. Review the name and wording."
+msgstr ""
+"Die PDF-Datei kann nicht alle Zeichen darstellen. Prüfen Sie Namen und Text."
+
+#. module: hr_holidays_expiry_notice
+#: model:ir.model.fields.selection,name:hr_holidays_expiry_notice.selection__leave_expiry_notice__channel__paper
+msgid "Paper"
+msgstr "Papier"
+
+#. module: hr_holidays_expiry_notice
+#: model_terms:ir.ui.view,arch_db:hr_holidays_expiry_notice.campaign_form
+msgid "Pause"
+msgstr "Pausieren"
+
+#. module: hr_holidays_expiry_notice
+#: model:ir.model.fields.selection,name:hr_holidays_expiry_notice.selection__leave_expiry_campaign__state__paused
+msgid "Paused"
+msgstr "Pausiert"
+
+#. module: hr_holidays_expiry_notice
+#: model:ir.model.fields,field_description:hr_holidays_expiry_notice.field_leave_expiry_notice__pdf
+msgid "Pdf"
+msgstr "PDF"
+
+#. module: hr_holidays_expiry_notice
+#: model:ir.model,name:hr_holidays_expiry_notice.model_leave_expiry_notice
+msgid "Personal leave expiry notice"
+msgstr "Persönlicher Hinweis zum Urlaubsverfall"
+
+#. module: hr_holidays_expiry_notice
+#. odoo-python
+#: code:addons/hr_holidays_expiry_notice/models/campaign.py:0
+msgid ""
+"Please request your leave in time. Unused days or hours shown as expiring "
+"may expire on the date shown."
+msgstr ""
+"Bitte beantragen Sie Ihren Urlaub rechtzeitig. Die als gefährdet "
+"ausgewiesenen Tage oder Stunden können zum angegebenen Datum verfallen."
+
+#. module: hr_holidays_expiry_notice
+#: model:ir.model.fields,field_description:hr_holidays_expiry_notice.field_leave_expiry_notice__parent_id
+msgid "Previous notice"
+msgstr "Vorheriger Hinweis"
+
+#. module: hr_holidays_expiry_notice
+#: model:ir.model.fields,field_description:hr_holidays_expiry_notice.field_leave_expiry_notice__purpose
+msgid "Purpose"
+msgstr "Zweck"
+
+#. module: hr_holidays_expiry_notice
+#: model:ir.model.fields.selection,name:hr_holidays_expiry_notice.selection__leave_expiry_notice__status__queued
+msgid "Queued"
+msgstr "In der Warteschlange"
+
+#. module: hr_holidays_expiry_notice
+#: model:ir.model.fields,field_description:hr_holidays_expiry_notice.field_leave_expiry_campaign__receipt_de
+msgid "Receipt De"
+msgstr "Bestätigung auf Deutsch"
+
+#. module: hr_holidays_expiry_notice
+#: model:ir.model.fields,field_description:hr_holidays_expiry_notice.field_leave_expiry_campaign__receipt_en
+msgid "Receipt En"
+msgstr "Bestätigung auf Englisch"
+
+#. module: hr_holidays_expiry_notice
+#: model:ir.model.fields,field_description:hr_holidays_expiry_notice.field_leave_expiry_notice__receipt_text
+msgid "Receipt Text"
+msgstr "Bestätigungstext"
+
+#. module: hr_holidays_expiry_notice
+#: model:ir.model.fields,field_description:hr_holidays_expiry_notice.field_leave_expiry_notice__recipient
+msgid "Recipient"
+msgstr "Empfänger"
+
+#. module: hr_holidays_expiry_notice
+#: model_terms:ir.ui.view,arch_db:hr_holidays_expiry_notice.notice_form
+msgid "Record bounce"
+msgstr "Unzustellbarkeit erfassen"
+
+#. module: hr_holidays_expiry_notice
+#: model_terms:ir.ui.view,arch_db:hr_holidays_expiry_notice.handover_form
+#: model_terms:ir.ui.view,arch_db:hr_holidays_expiry_notice.notice_form
+msgid "Record handover"
+msgstr "Übergabe erfassen"
+
+#. module: hr_holidays_expiry_notice
+#: model:ir.model,name:hr_holidays_expiry_notice.model_leave_expiry_handover
+msgid "Record paper handover"
+msgstr "Persönliche Übergabe erfassen"
+
+#. module: hr_holidays_expiry_notice
+#: model_terms:ir.ui.view,arch_db:hr_holidays_expiry_notice.campaign_form
+msgid "Refresh coverage"
+msgstr "Abdeckung aktualisieren"
+
+#. module: hr_holidays_expiry_notice
+#: model:ir.model.fields,field_description:hr_holidays_expiry_notice.field_leave_expiry_coverage__remaining
+msgid "Remaining"
+msgstr "Restanspruch"
+
+#. module: hr_holidays_expiry_notice
+#: model:ir.model.fields.selection,name:hr_holidays_expiry_notice.selection__leave_expiry_notice__purpose__reminder
+msgid "Reminder"
+msgstr "Erinnerung"
+
+#. module: hr_holidays_expiry_notice
+#: model:ir.model.fields,field_description:hr_holidays_expiry_notice.field_leave_expiry_campaign__interval
+msgid "Reminder days"
+msgstr "Erinnerungsfrist in Tagen"
+
+#. module: hr_holidays_expiry_notice
+#: model:ir.model.fields.selection,name:hr_holidays_expiry_notice.selection__leave_expiry_event__kind__replaced
+#: model:ir.model.fields.selection,name:hr_holidays_expiry_notice.selection__leave_expiry_notice__status__replaced
+msgid "Replaced"
+msgstr "Ersetzt"
+
+#. module: hr_holidays_expiry_notice
+#: model:ir.model.fields.selection,name:hr_holidays_expiry_notice.selection__leave_expiry_notice__purpose__replacement
+msgid "Replacement"
+msgstr "Ersatz"
+
+#. module: hr_holidays_expiry_notice
+#: model:ir.model.fields,field_description:hr_holidays_expiry_notice.field_leave_expiry_campaign__activity_user_id
+msgid "Responsible User"
+msgstr "Verantwortlicher Benutzer"
+
+#. module: hr_holidays_expiry_notice
+#: model:ir.model.fields,field_description:hr_holidays_expiry_notice.field_leave_expiry_campaign__retention
+msgid "Retention days after closure or last event"
+msgstr "Aufbewahrungstage nach Abschluss oder letztem Ereignis"
+
+#. module: hr_holidays_expiry_notice
+#. odoo-python
+#: code:addons/hr_holidays_expiry_notice/models/notice.py:0
+msgid "Review the coverage. No current replacement can be issued."
+msgstr "Prüfen Sie die Abdeckung. Derzeit kann kein Ersatz erstellt werden."
+
+#. module: hr_holidays_expiry_notice
+#. odoo-python
+#: code:addons/hr_holidays_expiry_notice/models/campaign.py:0
+msgid "Review uncovered leave before expiry"
+msgstr "Fehlende Urlaubshinweise vor dem Verfall prüfen"
+
+#. module: hr_holidays_expiry_notice
+#: model:ir.model.fields,field_description:hr_holidays_expiry_notice.field_leave_expiry_campaign__message_has_sms_error
+msgid "SMS Delivery error"
+msgstr "SMS-Zustellfehler"
+
+#. module: hr_holidays_expiry_notice
+#. odoo-python
+#: code:addons/hr_holidays_expiry_notice/models/campaign.py:0
+msgid "See the outstanding employees in the campaign coverage list."
+msgstr "Die Liste der Kampagne zeigt die Mitarbeiter ohne Hinweis."
+
+#. module: hr_holidays_expiry_notice
+#. odoo-python
+#: code:addons/hr_holidays_expiry_notice/models/campaign.py:0
+msgid "Select a draft or paused campaign."
+msgstr "Wählen Sie einen Entwurf oder eine pausierte Kampagne aus."
+
+#. module: hr_holidays_expiry_notice
+#. odoo-python
+#: code:addons/hr_holidays_expiry_notice/models/campaign.py:0
+msgid "Select allocated time off types."
+msgstr "Wählen Sie Abwesenheitsarten mit Zuteilung aus."
+
+#. module: hr_holidays_expiry_notice
+#. odoo-python
+#: code:addons/hr_holidays_expiry_notice/models/notice.py:0
+msgid "Select an outstanding paper delivery."
+msgstr "Wählen Sie eine ausstehende persönliche Übergabe aus."
+
+#. module: hr_holidays_expiry_notice
+#. odoo-python
+#: code:addons/hr_holidays_expiry_notice/models/notice.py:0
+msgid "Select an unresolved notice."
+msgstr "Wählen Sie einen ungeklärten Hinweis aus."
+
+#. module: hr_holidays_expiry_notice
+#: model:ir.model.fields,field_description:hr_holidays_expiry_notice.field_leave_expiry_campaign__send_on
+msgid "Send On"
+msgstr "Versanddatum"
+
+#. module: hr_holidays_expiry_notice
+#: model:ir.model.fields.selection,name:hr_holidays_expiry_notice.selection__leave_expiry_coverage__status__covered
+#: model:ir.model.fields.selection,name:hr_holidays_expiry_notice.selection__leave_expiry_event__kind__sent
+#: model:ir.model.fields.selection,name:hr_holidays_expiry_notice.selection__leave_expiry_notice__status__sent
+msgid "Sent"
+msgstr "Gesendet"
+
+#. module: hr_holidays_expiry_notice
+#: model:ir.model.fields,field_description:hr_holidays_expiry_notice.field_leave_expiry_notice__sent_on
+msgid "Sent On"
+msgstr "Gesendet am"
+
+#. module: hr_holidays_expiry_notice
+#: model_terms:ir.ui.view,arch_db:hr_holidays_expiry_notice.campaign_form
+msgid "Start automatic notices on the selected date?"
+msgstr "Automatische Hinweise am ausgewählten Datum starten?"
+
+#. module: hr_holidays_expiry_notice
+#: model:ir.model.fields,field_description:hr_holidays_expiry_notice.field_leave_expiry_campaign__state
+msgid "State"
+msgstr "Status"
+
+#. module: hr_holidays_expiry_notice
+#: model:ir.model.fields,field_description:hr_holidays_expiry_notice.field_leave_expiry_coverage__status
+#: model:ir.model.fields,field_description:hr_holidays_expiry_notice.field_leave_expiry_notice__status
+msgid "Status"
+msgstr ""
+
+#. module: hr_holidays_expiry_notice
+#: model:ir.model.fields,help:hr_holidays_expiry_notice.field_leave_expiry_campaign__activity_state
+msgid ""
+"Status based on activities\n"
+"Overdue: Due date is already passed\n"
+"Today: Activity date is today\n"
+"Planned: Future activities."
+msgstr ""
+"Status nach Aktivitäten\n"
+"Überfällig bedeutet, dass die Frist verstrichen ist.\n"
+"Heute bedeutet, dass die Aktivität heute fällig ist.\n"
+"Geplant bedeutet, dass die Aktivität später fällig ist."
+
+#. module: hr_holidays_expiry_notice
+#: model:ir.model.fields.selection,name:hr_holidays_expiry_notice.selection__leave_expiry_notice__purpose__supplement
+msgid "Supplement"
+msgstr "Ergänzung"
+
+#. module: hr_holidays_expiry_notice
+#: model:ir.model.fields,field_description:hr_holidays_expiry_notice.field_leave_expiry_campaign__hold
+msgid "Suspend cleanup"
+msgstr "Löschung aussetzen"
+
+#. module: hr_holidays_expiry_notice
+#: model:ir.model.fields,field_description:hr_holidays_expiry_notice.field_leave_expiry_campaign__text_de
+msgid "Text De"
+msgstr "Deutscher Text"
+
+#. module: hr_holidays_expiry_notice
+#: model:ir.model.fields,field_description:hr_holidays_expiry_notice.field_leave_expiry_campaign__text_en
+msgid "Text En"
+msgstr "Englischer Text"
+
+#. module: hr_holidays_expiry_notice
+#. odoo-python
+#: code:addons/hr_holidays_expiry_notice/models/handover.py:0
+msgid "The figures changed. Review coverage and print a replacement."
+msgstr ""
+"Die Werte haben sich geändert. Prüfen Sie die Abdeckung und drucken Sie eine"
+" neue Fassung."
+
+#. module: hr_holidays_expiry_notice
+#. odoo-python
+#: code:addons/hr_holidays_expiry_notice/models/campaign.py:0
+msgid "This campaign is closed."
+msgstr "Diese Kampagne ist geschlossen."
+
+#. module: hr_holidays_expiry_notice
+#: model:ir.model.constraint,message:hr_holidays_expiry_notice.constraint_leave_expiry_event_one_event
+msgid "This event was already recorded."
+msgstr "Dieses Ereignis wurde bereits erfasst."
+
+#. module: hr_holidays_expiry_notice
+#: model:ir.model.constraint,message:hr_holidays_expiry_notice.constraint_leave_expiry_slot_active_type
+msgid "This leave type already has an active campaign."
+msgstr "Für diese Abwesenheitsart gibt es bereits eine aktive Kampagne."
+
+#. module: hr_holidays_expiry_notice
+#: model:ir.model.constraint,message:hr_holidays_expiry_notice.constraint_leave_expiry_notice_one_wave
+msgid "This notice already exists."
+msgstr "Dieser Hinweis ist bereits vorhanden."
+
+#. module: hr_holidays_expiry_notice
+#: model:ir.actions.server,name:hr_holidays_expiry_notice.cron_expiry_ir_actions_server
+msgid "Time Off: Review leave expiry notices"
+msgstr "Abwesenheiten und Urlaubshinweise prüfen"
+
+#. module: hr_holidays_expiry_notice
+#: model:ir.model.fields,field_description:hr_holidays_expiry_notice.field_leave_expiry_campaign__type_ids
+#: model:ir.model.fields,field_description:hr_holidays_expiry_notice.field_leave_expiry_coverage__type_id
+#: model:ir.model.fields,field_description:hr_holidays_expiry_notice.field_leave_expiry_slot__type_id
+msgid "Type"
+msgstr "Art"
+
+#. module: hr_holidays_expiry_notice
+#: model:ir.model.fields,help:hr_holidays_expiry_notice.field_leave_expiry_campaign__activity_exception_decoration
+msgid "Type of the exception activity on record."
+msgstr "Art der Aktivitätsausnahme im Datensatz."
+
+#. module: hr_holidays_expiry_notice
+#: model:ir.model.fields,field_description:hr_holidays_expiry_notice.field_leave_expiry_coverage__unit
+msgid "Unit"
+msgstr "Einheit"
+
+#. module: hr_holidays_expiry_notice
+#. odoo-python
+#: code:addons/hr_holidays_expiry_notice/models/campaign.py:0
+msgid "Use campaign actions."
+msgstr "Verwenden Sie die Kampagnenaktionen."
+
+#. module: hr_holidays_expiry_notice
+#. odoo-python
+#: code:addons/hr_holidays_expiry_notice/models/campaign.py:0
+msgid "Wait for queued mail to finish before closing."
+msgstr ""
+"Warten Sie mit dem Schließen, bis alle E-Mails in der Warteschlange "
+"verarbeitet wurden."
+
+#. module: hr_holidays_expiry_notice
+#: model:ir.model.fields,field_description:hr_holidays_expiry_notice.field_leave_expiry_campaign__warned
+msgid "Warned"
+msgstr "Gewarnt"
+
+#. module: hr_holidays_expiry_notice
+#: model:ir.model.fields,field_description:hr_holidays_expiry_notice.field_leave_expiry_campaign__lead
+msgid "Warning days"
+msgstr "Vorwarnzeit in Tagen"
+
+#. module: hr_holidays_expiry_notice
+#: model:ir.model.fields,field_description:hr_holidays_expiry_notice.field_leave_expiry_campaign__website_message_ids
+msgid "Website Messages"
+msgstr "Website-Nachrichten"
+
+#. module: hr_holidays_expiry_notice
+#: model:ir.model.fields,help:hr_holidays_expiry_notice.field_leave_expiry_campaign__website_message_ids
+msgid "Website communication history"
+msgstr "Kommunikationsverlauf der Website"
+
+#. module: hr_holidays_expiry_notice
+#: model_terms:ir.ui.view,arch_db:hr_holidays_expiry_notice.campaign_form
+msgid "Wording"
+msgstr "Wortlaut"
+
+#. module: hr_holidays_expiry_notice
+#: model:ir.model.fields,field_description:hr_holidays_expiry_notice.field_leave_expiry_campaign__year
+#: model:ir.model.fields,field_description:hr_holidays_expiry_notice.field_leave_expiry_slot__year
+msgid "Year"
+msgstr "Jahr"
+
+#. module: hr_holidays_expiry_notice
+#. odoo-python
+#: code:addons/hr_holidays_expiry_notice/models/notice.py:0
+msgid "days"
+msgstr "Tage"
+
+#. module: hr_holidays_expiry_notice
+#. odoo-python
+#: code:addons/hr_holidays_expiry_notice/models/notice.py:0
+msgid "hours"
+msgstr "Stunden"

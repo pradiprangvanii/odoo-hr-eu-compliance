@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<!-- Copyright 2026 Pradip Rangvani. License LGPL-3.0 or later (https://www.gnu.org/licenses/lgpl-3.0.html). -->
+<odoo>
+<record id="rule_campaign_company" model="ir.rule"><field name="name">leave.expiry.campaign company</field><field name="model_id" ref="model_leave_expiry_campaign"/><field name="domain_force">[('company_id', 'in', company_ids)]</field></record>
+<record id="rule_notice_company" model="ir.rule"><field name="name">leave.expiry.notice company</field><field name="model_id" ref="model_leave_expiry_notice"/><field name="domain_force">[('company_id', 'in', company_ids)]</field></record>
+<record id="rule_notice_officer" model="ir.rule"><field name="name">notice_officer</field><field name="model_id" ref="model_leave_expiry_notice"/><field name="groups" eval="[(4, ref('hr_holidays.group_hr_holidays_user'))]"/><field name="domain_force">[(1, "=", 1)]</field></record>
+<record id="rule_notice_admin" model="ir.rule"><field name="name">notice_admin</field><field name="model_id" ref="model_leave_expiry_notice"/><field name="groups" eval="[(4, ref('hr_holidays.group_hr_holidays_manager'))]"/><field name="domain_force">[(1, "=", 1)]</field></record>
+<record id="rule_notice_staff" model="ir.rule"><field name="name">notice_staff</field><field name="model_id" ref="model_leave_expiry_notice"/><field name="groups" eval="[(4, ref('base.group_user'))]"/><field name="domain_force">['|', ('employee_id.user_id', '=', user.id), ('employee_id.parent_id.user_id', '=', user.id)]</field></record>
+<record id="rule_event_company" model="ir.rule"><field name="name">leave.expiry.event company</field><field name="model_id" ref="model_leave_expiry_event"/><field name="domain_force">[('company_id', 'in', company_ids)]</field></record>
+<record id="rule_coverage_company" model="ir.rule"><field name="name">leave.expiry.coverage company</field><field name="model_id" ref="model_leave_expiry_coverage"/><field name="domain_force">[('company_id', 'in', company_ids)]</field></record>
+<record id="rule_handover_company" model="ir.rule"><field name="name">leave.expiry.handover company</field><field name="model_id" ref="model_leave_expiry_handover"/><field name="domain_force">[('company_id', 'in', company_ids)]</field></record>
+    <record id="rule_slot_company" model="ir.rule">
+        <field name="name">Campaign reservations by company</field>
+        <field name="model_id" ref="model_leave_expiry_slot"/>
+        <field name="domain_force">[('company_id', 'in', company_ids)]</field>
+    </record>
+</odoo>
